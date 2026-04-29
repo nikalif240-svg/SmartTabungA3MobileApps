@@ -1,0 +1,61 @@
+# ==========================================
+# 1. PROJECT IDENTITY
+# ==========================================
+name: assessment3 # The internal code name of your Smart Tabung project.
+description: "A new Flutter project." # A short description of what your app does.
+
+publish_to: 'none' # Keeps your app private. It prevents you from accidentally uploading your Masjid security app to the public internet for anyone to download.
+
+version: 1.0.0+1 # Your app's version. "1.0.0" is the release number, and "+1" is the build number. If you update the app later, you change this to 1.0.0+2.
+
+# ==========================================
+# 2. FLUTTER ENVIRONMENT
+# ==========================================
+environment:
+  sdk: ^3.10.4 # Tells the system that this code requires at least Flutter version 3.10.4 to compile properly.
+
+# ==========================================
+# 3. DEPENDENCIES (The "Shopping List" of tools)
+# ==========================================
+dependencies:
+  flutter:
+    sdk: flutter # Brings in the core Flutter framework so you can build screens, buttons, and cards.
+
+  cupertino_icons: ^1.0.8 # Gives you access to Apple-style (iOS) icons just in case you need them.
+
+  google_fonts: ^7.0.2 # The tool we added to make your typography look highly professional (loading Montserrat and Lato fonts from the web).
+
+  # --- FIREBASE (Your Cloud Engine) ---
+  firebase_core: ^3.6.0 # The main engine that connects your app to Google Firebase.
+  firebase_auth: ^5.3.1 # Handles your secure email/password login system.
+  firebase_database: ^11.0.5 # Connects to the Realtime Database so your app can read the live ESP32 sensors (DHT11, PIR, Vibration).
+  firebase_messaging: ^15.2.4 # The magic behind your push notifications (FCM) when the physical alarm triggers.
+  
+  # --- MULTIMEDIA ---
+  youtube_player_flutter: ^9.1.3 # The package that allows you to play the Masjid Negeri Sabah video on mobile to get Multimedia marks.
+  flutter_inappwebview: ^6.0.0 # A powerful tool that lets you open live web pages directly inside your app without kicking the user out to Chrome.
+
+# ==========================================
+# 4. DEVELOPER TOOLS (Behind-the-scenes helpers)
+# ==========================================
+dev_dependencies:
+  flutter_test:
+    sdk: flutter # Tools used for automated robot testing (mostly for advanced debugging).
+
+  flutter_lints: ^6.0.0 # Think of this as a strict "spell-checker" for your code. It gives you blue squiggly lines if your code formatting is messy.
+
+# ==========================================
+# 5. FLUTTER SPECIFICS (Assets and Design)
+# ==========================================
+flutter:
+
+  uses-material-design: true # Activates Google's standard Material Design library so you can use built-in widgets like Scaffold, AppBar, and standard Icons.
+
+  # --- ASSETS (Your Image Registration) ---
+  # Every time you add a picture or GIF to your project folder, you MUST register it here, otherwise Flutter won't pack it into the phone
+  assets:
+    - assets/siren.png # Your alarm control button icon.
+    - assets/humidity.png # The water droplet icon for your DHT11 sensor card.
+    - assets/thermometer.png # The temperature icon for your DHT11 sensor card.
+    - assets/smarttabung.png # Your main project logo.
+    - assets/graduate.gif # The spinning graduation cap for your Academic Integrity declaration page.

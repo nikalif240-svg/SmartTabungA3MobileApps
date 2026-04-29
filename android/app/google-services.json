@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "979997914652",
+    "firebase_url": "https://smarttabungproject-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "smarttabungproject",
+    "storage_bucket": "smarttabungproject.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:979997914652:android:412db27ab8bc6c104b11d9",
+        "android_client_info": {
+          "package_name": "com.example.assessment3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAr-umv91gB9iysUYwQC6q-uIVIIa2vvWc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
